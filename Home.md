@@ -9,26 +9,26 @@ In this section you will find documentation for
 
 This wiki will be continually enhanced to offer more insights and reference material on how to best utilize our Vector SDK for Web.
 
-- [Table of Contents](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki)
+- [Table of Contents](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki)
     - Map Methods & Events
-        - [Map Properties](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/mapProperties)
-        - [Map Methods](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/mapMethods)
-        - [Map Events](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/mapEvents)        
+        - [Map Properties](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/mapProperties)
+        - [Map Methods](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/mapMethods)
+        - [Map Events](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/mapEvents)        
     - Drawables on the Map
-        - [Markers](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/markers)
-            - [Marker Properties](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/markerProperties)
-            - [Marker Methods](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/markerMethods)
-            - [Marker Events](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/markerEvents)
-        - [Info Windows](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/infoWindows)        
-        - [Polylines](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/polyline)
-        - [Polygon](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/polygon)
-        - [Circles](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/circle)
+        - [Markers](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/markers)
+            - [Marker Properties](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/markerProperties)
+            - [Marker Methods](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/markerMethods)
+            - [Marker Events](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/markerEvents)
+        - [Info Windows](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/infoWindows)        
+        - [Polylines](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/polyline)
+        - [Polygon](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/polygon)
+        - [Circles](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/circle)
     - Overlays
-        - [GeoJSON](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/geoJson)
-        - [HeatMap](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/heatMap)
-        - [KML](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/kml)
+        - [GeoJSON](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/geoJson)
+        - [HeatMap](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/heatMap)
+        - [KML](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/kml)
     - External Source Overlays
-        - [RasterSource](https://github.com/souravsharma110/mapmyindia-vector-map-js-sdk/wiki/RasterSource)
+        - [RasterSource](https://github.com/MapmyIndia/MapmyIndia-Interactive-Vector-Maps-JS-SDK/wiki/RasterSource)
 
 
 Thank you
