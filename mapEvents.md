@@ -3,7 +3,9 @@
 
 You can get your api key to be used in this document here: [https://www.mapmyindia.com/api/signup](https://www.mapmyindia.com/api/signup)
 
-Map Event [Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/mapEvent)
+Map Event 
+
+[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/mapEvent) | [JS Fiddle](https://jsfiddle.net/mapmyindia_map/70rn461b/)
 
 ## Map Events Quick Reference: 
 
