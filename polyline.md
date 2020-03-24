@@ -151,7 +151,7 @@ Polyline = new MapmyIndia.Polyline({
 
 #### [Gradient Polyline](#Gradient-Polyline)
 
-[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/gradient-polyline)
+[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/gradient-polyline) | [JS Fiddle](https://jsfiddle.net/mapmyindia_map/r3fbzje5/)
 
 ```js
     var pts=[{lat:28.55108, lng:77.26913},{lat:28.55106,lng: 77.26906},{lat:28.55105,lng: 77.26897},{lat:28.55101,lng:77.26872},{lat:28.55099, lng:77.26849},{lat:28.55097, lng:77.26831},{lat:28.55093, lng:77.26794},{lat:28.55089, lng:77.2676},{lat:28.55123, lng:77.26756},{lat:28.55145, lng:77.26758},{lat:28.55168, lng:77.26758},{lat:28.55175, lng:77.26759},{lat:28.55177, lng:77.26755},{lat:28.55179, lng:77.26753}];
@@ -168,7 +168,7 @@ Polyline = new MapmyIndia.Polyline({
 
 #### [Animated Polyline](#Animated-Polyline)
 
-[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/animated-polyline)
+[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/animated-polyline) | [JS Fiddle](https://jsfiddle.net/mapmyindia_map/z2phvs5b/)
 
 *Polyline draw point by point with speed*
 
@@ -208,7 +208,7 @@ Polyline = new MapmyIndia.Polyline({
 
 #### [Multi Colored Polyline](#Multi-Colored-Polyline)
 
-[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/decorated-polyline)
+[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/decorated-polyline) | [JS Fiddle](https://jsfiddle.net/mapmyindia_map/r3fbzje5/)
 
 ```js
 	Polyline = new MapmyIndia.Polyline({
