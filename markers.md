@@ -43,7 +43,7 @@ var marker = new MapmyIndia.Marker({
 
 [**Multiple Marker With cluster**](#Multiple-Marker-With-cluster)
 
-[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/multiple-marker)
+[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/multiple-marker) | [JS Fiddle](https://jsfiddle.net/mapmyindia_map/efo0cn2r/)
 
 ```js
     var geoData={
