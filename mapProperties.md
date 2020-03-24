@@ -3,7 +3,8 @@
 
 You can get your api key to be used in this document here: [https://www.mapmyindia.com/api/signup](https://www.mapmyindia.com/api/signup)
 
-Map Properties [Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/map-properties)
+Map Properties 
+[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/map-properties) | [JS Fiddle](https://jsfiddle.net/mapmyindia_map/0pru8dxo/)
 
 ## Map Properties Quick Reference: 
 
