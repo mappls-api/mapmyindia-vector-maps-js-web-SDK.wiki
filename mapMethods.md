@@ -3,7 +3,9 @@
 
 You can get your api key to be used in this document here: [https://www.mapmyindia.com/api/signup](https://www.mapmyindia.com/api/signup)
 
-Map Methods [Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/map-methods)
+Map Methods 
+
+[Live Demo](https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/map-methods) | [JS Fiddle](https://jsfiddle.net/mapmyindia_map/9o8ezhys/)
 
 ## Map Methods Quick Reference: 
 
