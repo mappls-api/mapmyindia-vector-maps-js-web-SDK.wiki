@@ -132,6 +132,11 @@ Map Methods
 ```js
     map.moveLayer();
 ```
+- **indoor floor:** In case of indoor callback.
+
+```js
+    map.floor_show({map: mapobj,floor:any floor no});
+```
 
 - **loaded:** Returns a Boolean indicating whether the map is fully loaded.
 Returns `false` if the style is not yet fully loaded, or if there has been a change to the sources or style that has not yet fully loaded.
