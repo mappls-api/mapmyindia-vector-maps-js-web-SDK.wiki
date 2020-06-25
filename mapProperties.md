@@ -195,6 +195,39 @@ Map Properties
         console.log(e);
     }
 ```
+- **Indoor: To show indoor floor plans in MapmyIndia Vector SDK. This property should set to True** 
+
+```js
+    {
+        indoor: true
+    }
+```
+- **Indoor_callback: Indoor Callback Method** 
+
+```js
+    {
+        indoor_callback: show_ind
+    }
+```
+- **Indoor_position:**  Any values from the following are possible:
+    - `TOP_CENTER`
+    - `TOP_LEFT`
+    - `TOP_RIGHT`
+    - `LEFT_TOP`
+    - `RIGHT_TOP`
+    - `LEFT_CENTER`
+    - `RIGHT_CENTER`
+    - `LEFT_BOTTOM`
+    - `RIGHT_BOTTOM`
+    - `BOTTOM_CENTER`
+    - `BOTTOM_LEFT`
+    - `BOTTOM_RIGHT` 
+
+```js
+    {
+        indoor_position: 'bottom-left'
+    }
+```
 
 **Example**:
 
@@ -217,6 +250,9 @@ Map Properties
         clickableIcons_callback: call_method_name,
         heading: 100,
         tilt: 45,
+        indoor: true,
+        indoor_callback: show_ind,
+        indoor_position: 'bottom-left'
     });
 ```
 
