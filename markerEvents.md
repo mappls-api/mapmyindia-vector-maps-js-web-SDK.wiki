@@ -10,7 +10,7 @@ You can get your api key to be used in this document here: [https://www.mapmyind
 - **click:** Fired when a pointing device (usually a mouse) is pressed on the marker.
 
 ```js
-        marker.addListener('load', function () { console.log('click');}); 
+        marker.addListener('click', function () { console.log('click');}); 
 ```
 
 - **cursor_changed:** Fired when a pointing device (usually a mouse) is pressed and released at the same point on the marker.
