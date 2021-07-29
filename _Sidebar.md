@@ -3,6 +3,10 @@
         - [Map Properties](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/mapProperties)
         - [Map Methods](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/mapMethods)
         - [Map Events](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/mapEvents)        
+    
+    - [Set MapmyIndia Style](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/Set-MapmyIndia-Style)
+        - [get styles](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/Set-MapmyIndia-Style#list-of-available-styles)
+        - [set styles](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/Set-MapmyIndia-Style#Set-MapmyIndia-Styles)
     - Drawables on the Map
         - [Markers](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/markers)
             - [Marker Properties](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/markerProperties)
