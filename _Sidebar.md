@@ -5,7 +5,7 @@
         - [Map Events](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/mapEvents)        
     
     - [Set MapmyIndia Style](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/Set-MapmyIndia-Style)
-        - [get styles](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/Set-MapmyIndia-Style#list-of-available-styles)
+        - [List of styles](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/Set-MapmyIndia-Style#list-of-available-styles)
         - [set styles](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/Set-MapmyIndia-Style#Set-MapmyIndia-Styles)
     - Drawables on the Map
         - [Markers](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/markers)
