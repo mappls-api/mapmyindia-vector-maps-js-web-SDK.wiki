@@ -19,6 +19,7 @@ To get the list of available styles :
 **Method:**
 
 MapmyIndia.getStyles();
+Click for Live Demo: https://www.mapmyindia.com/api/advanced-maps/WebSDK-LiveDemo/map_style
 
 `MapmyIndiaStyle` contains below parameters:
 
