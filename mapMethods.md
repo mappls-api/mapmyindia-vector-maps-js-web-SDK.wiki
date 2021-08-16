@@ -144,7 +144,12 @@ Returns `false` if the style is not yet fully loaded, or if there has been a cha
 ```js
     map.loaded();
 ```
+- **setToken:** Returns a Boolean indicating whether the token set or not.
+Returns `false` if the token is not valid else return true.
 
+```js
+    map.setToken('newToken');
+```
 For any queries and support, please contact: 
 
 ![Email](https://www.google.com/a/cpanel/mapmyindia.co.in/images/logo.gif?service=google_gsuite) 
