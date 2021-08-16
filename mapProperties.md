@@ -195,6 +195,17 @@ Map Properties
         console.log(e);
     }
 ```
+- **token_callback:** Callback method when token expired
+
+```js
+    {
+        token_callback: callBackMethod
+    }
+    
+    token_callback(e){ if(e.error='Token Expired') mapObj.setToken('newToken');
+        console.log(e);
+    }
+```
 - **Indoor: To show indoor floor plans in MapmyIndia Vector SDK. This property should set to True** 
 
 ```js
