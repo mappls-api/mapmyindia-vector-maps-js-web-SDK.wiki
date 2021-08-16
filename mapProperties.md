@@ -195,7 +195,7 @@ Map Properties
         console.log(e);
     }
 ```
-- **token_callback:** Callback method when token expired
+- **token_callback:**(Optional) Callback method invoke when token expired
 
 ```js
     {
