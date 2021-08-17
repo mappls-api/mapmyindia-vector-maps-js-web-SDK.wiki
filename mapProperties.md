@@ -195,7 +195,7 @@ Map Properties
         console.log(e);
     }
 ```
-- **token_callback:**(Optional) Callback method invoke when token expired
+- **token_callback:**(Optional) Callback method for any token related issues. return error like  {error: "Token Expired", code: 401}
 
 ```js
     {
