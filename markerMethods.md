@@ -32,7 +32,8 @@ You can get your api key to be used in this document here: [https://www.mapmyind
 - **setPopup:**
 
 ```js
-    marker.setPopup("string");
+    marker.setPopup("html",popupOptions);
+    ie. marker.setPopup("India",{openPopup:true});
 ```
 
 - **getPosition:** Returns the compass heading of aerial imagery.
