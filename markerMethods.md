@@ -32,7 +32,7 @@ You can get your api key to be used in this document here: [https://www.mapmyind
 - **setPopup:**
 
 ```js
-    marker.setPopup("html",popupOptions);
+    marker.setPopup("html",popupOptions(optional));
     ie. marker.setPopup("India",{openPopup:true});
 ```
 
