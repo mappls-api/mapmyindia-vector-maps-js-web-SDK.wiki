@@ -1,6 +1,6 @@
-- [Table of Contents](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki)
+- [Table of Contents](https://github.com/mappls-api/mapmyindia-vector-maps-js-web-SDK/wiki)
     - Map Methods & Events
-        - [Map Properties](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/mapProperties)
+        - [Map Properties](https://github.com/mappls-api/mapmyindia-vector-maps-js-web-SDK/wiki/mapProperties)
         - [Map Methods](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/mapMethods)
         - [Map Events](https://github.com/MapmyIndia/mapmyindia-vector-maps-js-web-SDK/wiki/mapEvents)        
     
